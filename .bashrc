@@ -44,7 +44,6 @@ PS1="${color_user}\u@\h ${color_reset}\w $ "
 unset color_reset color_user
 
 # aliases
-alias ls='ls --color=auto --group-directories-first'
 alias ls='ls -h --color=auto --group-directories-first'
 alias ll='ls --color=auto -lah --group-directories-first'
 
